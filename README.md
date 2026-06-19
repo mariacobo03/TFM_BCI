@@ -49,7 +49,7 @@ Dataset de validación externa con 109 sujetos, 64 canales EEG y tareas de imagi
 Modelos de Deep Learning para Interfaces Cerebro-Computador (BCI) basadas en EEG
 
 **Autores:**  
-Alba Mas & Maria Cobo  
+Maria Cobo & Alba Mas
 
 **Máster:**  
 Máster Universitario en Inteligencia Artificial  
