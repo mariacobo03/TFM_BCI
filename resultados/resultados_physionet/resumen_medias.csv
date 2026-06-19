@@ -1,0 +1,9 @@
+dataset,escenario,modelo,acc_media,acc_std,kappa_media,kappa_std
+BCIC-IV-2a,intra,EEGNet,63.70,16.44,0.5160,0.2192
+BCIC-IV-2a,intra,Conformer,60.92,17.71,0.4789,0.2361
+BCIC-IV-2a,loso,EEGNet,43.59,13.88,0.2385,0.1850
+BCIC-IV-2a,loso,Conformer,43.44,15.59,0.2459,0.2050
+PhysioNet,intra,EEGNet,61.73,13.97,0.2088,0.2908
+PhysioNet,intra,Conformer,51.85,22.22,0.0619,0.4394
+PhysioNet,loso,EEGNet,61.23,5.84,0.2240,0.1163
+PhysioNet,loso,Conformer,63.21,6.30,0.2695,0.1211
