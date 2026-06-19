@@ -10,7 +10,7 @@ Este directorio contiene la implementación del Trabajo Fin de Máster:
 
 En esta carpeta se incluye un único notebook:
 
-- `main.ipynb` → Notebook principal con todo el flujo del proyecto:
+- `TFM.ipynb` → Notebook principal con todo el flujo del proyecto:
   - Carga de datos
   - Preprocesamiento EEG
   - Entrenamiento de modelos (EEGNet y EEG Conformer)
