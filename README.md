@@ -1,11 +1,3 @@
-<!--
-Instrucciones para Maria (borra este comentario antes de hacer push):
-1. Rellena cada [TODO] con datos de tu memoria y de tu código; no escribas nada que no puedas comprobar.
-2. Comprueba las cifras ya rellenadas contra las tablas de la memoria (son las del ejemplo 1 del formulario).
-3. El título en inglés es una traducción del tuyo; cámbialo si el oficial es otro.
-4. Añade un archivo LICENSE y un requirements.txt o environment.yml.
--->
-
 # Deep Learning Models for EEG-Based Brain-Computer Interfaces (BCI)
 
 English first. [Versión en español más abajo](#español).
@@ -58,44 +50,15 @@ What the results show:
 - The Transformer's advantage is **data-dependent**: EEG Conformer only overtakes EEGNet in the setting with the most aggregated training data (PhysioNet LOSO), where it even improves over its own within-subject result; with little data per subject it matches or trails the compact CNN.
 - Decoder selection should therefore be tested under the calibration setup the application will actually use.
 
-## Contributions
-
-- Maria Cobo: [TODO: confirm] implemented and trained EEGNet; led the leave-one-subject-out evaluation of both models.
-- Alba Mas: [TODO: confirm] implemented and trained EEG Conformer; led the within-subject evaluation, the robustness analysis and the interpretability study.
-
 ## Repository structure
 
-- `código/`: source code. [TODO: list the main scripts or notebooks and what each does.]
+- `código/`: source code.
 - `resultados/`: results.
 - `images/`: figures, including the pipeline diagram.
-
-## Reproducing the results
-
-[TODO: replace each placeholder with the real command; each step should run from a clean clone.]
-
-1. **Environment:** Python [TODO: version]; `pip install -r requirements.txt` ([TODO: add the file with the PyTorch version and the other libraries: PyTorch, MOABB, MNE-Python, scikit-learn, NumPy, pandas, Matplotlib]).
-2. **Data:** download both datasets (links above) into `[TODO: data folder]`.
-3. **Preprocessing:** `[TODO: command]`.
-4. **Training and evaluation:** `[TODO: command]` for within-subject and `[TODO: command]` for LOSO, for each model and dataset.
-5. **Results and figures:** written to `[TODO: folder]`; `[TODO: command]` rebuilds the results table.
-
-Hardware, runtime and random seeds: trained on GPU (Google Colab); fixed random seed 42 for reproducibility. [TODO: add the GPU model and approximate runtime.]
 
 ## Model interpretation
 
 We inspect what each model learns on a representative subject. **EEGNet** learns temporal filters whose frequency response peaks in the **mu (8–13 Hz)** and **beta (13–30 Hz)** sensorimotor bands, and spatial filters that contrast channels much like classical Common Spatial Patterns (CSP) — evidence that it captures neurophysiologically meaningful activity (ERD/ERS) rather than noise. **EEG Conformer**, in contrast, shows an almost **uniform attention map** (~0.016 ≈ 1/62), indicating that its self-attention does not specialise under limited data. [TODO: link the specific figures in `images/` (EEGNet spectral/spatial filters and EEG Conformer attention maps).]
-
-## License
-
-[TODO: add a LICENSE file; the datasets keep their own terms.]
-
-## References
-
-- Lawhern, V. J. et al. (2018). EEGNet: a compact convolutional neural network for EEG-based brain-computer interfaces. *Journal of Neural Engineering*, 15(5), 056013. https://doi.org/10.1088/1741-2552/aace8c
-- Song, Y., Zheng, Q., Liu, B., Gao, X. (2023). EEG Conformer: Convolutional Transformer for EEG Decoding and Visualization. *IEEE Transactions on Neural Systems and Rehabilitation Engineering*, 31, 710-719. https://doi.org/10.1109/TNSRE.2022.3230250
-- Tangermann, M. et al. (2012). Review of the BCI Competition IV. *Frontiers in Neuroscience*, 6, 55.
-- Schalk, G. et al. (2004). BCI2000: a general-purpose brain-computer interface (BCI) system. *IEEE Transactions on Biomedical Engineering*, 51(6), 1034-1043.
-- Schalk, G. (2009). EEG Motor Movement/Imagery Dataset (version 1.0.0). PhysioNet. https://doi.org/10.13026/C28G6P
 
 ---
 
@@ -132,7 +95,7 @@ Se utilizan dos bases de datos públicas ampliamente empleadas en la literatura 
 Dataset principal con 9 sujetos sanos, 22 canales EEG y 4 clases de imaginería motora (mano izquierda, derecha, pies y lengua). Es uno de los benchmarks más utilizados en la comunidad científica.
 
 #### PhysioNet EEG Motor Movement/Imagery Dataset
-Dataset de validación externa con 109 sujetos, 64 canales EEG y tareas de imaginería motora de manos y pies. Se utiliza para evaluar la generalización inter-sujeto. En este trabajo se emplea un subconjunto de nueve sujetos y una tarea de dos clases: **mano izquierda frente a mano derecha** ([TODO: confirmar los IDs exactos de los sujetos si quieres listarlos]).
+Dataset de validación externa con 109 sujetos, 64 canales EEG y tareas de imaginería motora de manos y pies. Se utiliza para evaluar la generalización inter-sujeto. En este trabajo se emplea un subconjunto de nueve sujetos y una tarea de dos clases: **mano izquierda frente a mano derecha**.
 
 ---
 
