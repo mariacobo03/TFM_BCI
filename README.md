@@ -21,7 +21,7 @@ The main goal is to analyse how two deep-learning architectures perform on **mot
 ## Datasets
 
 - **BCI Competition IV 2a** (main dataset): 9 healthy subjects, 22 EEG channels and four motor-imagery classes (left hand, right hand, feet, tongue). One of the most widely used benchmarks in the BCI community. [Dataset page](https://www.bbci.de/competition/iv/).
-- **PhysioNet EEG Motor Movement/Imagery Dataset** (external validation): 109 subjects and 64 EEG channels in the full dataset, with hand and foot motor-imagery tasks; used to evaluate inter-subject generalization. We use a **nine-subject, two-class subset**: the first nine subjects and the two hand motor-imagery classes, **left hand vs. right hand** ([TODO: confirm the exact subject IDs if you want to list them explicitly]). [Dataset page](https://physionet.org/content/eegmmidb/1.0.0/).
+- **PhysioNet EEG Motor Movement/Imagery Dataset** (external validation): 109 subjects and 64 EEG channels in the full dataset, with hand and foot motor-imagery tasks; used to evaluate inter-subject generalization. We use a **nine-subject, two-class subset**: the first nine subjects and the two hand motor-imagery classes, **left hand vs. right hand**. [Dataset page](https://physionet.org/content/eegmmidb/1.0.0/).
 
 ## Methodology
 
@@ -58,7 +58,7 @@ What the results show:
 
 ## Model interpretation
 
-We inspect what each model learns on a representative subject. **EEGNet** learns temporal filters whose frequency response peaks in the **mu (8–13 Hz)** and **beta (13–30 Hz)** sensorimotor bands, and spatial filters that contrast channels much like classical Common Spatial Patterns (CSP) — evidence that it captures neurophysiologically meaningful activity (ERD/ERS) rather than noise. **EEG Conformer**, in contrast, shows an almost **uniform attention map** (~0.016 ≈ 1/62), indicating that its self-attention does not specialise under limited data. [TODO: link the specific figures in `images/` (EEGNet spectral/spatial filters and EEG Conformer attention maps).]
+We inspect what each model learns on a representative subject. **EEGNet** learns temporal filters whose frequency response peaks in the **mu (8–13 Hz)** and **beta (13–30 Hz)** sensorimotor bands, and spatial filters that contrast channels much like classical Common Spatial Patterns (CSP) — evidence that it captures neurophysiologically meaningful activity (ERD/ERS) rather than noise. **EEG Conformer**, in contrast, shows an almost **uniform attention map** (~0.016 ≈ 1/62), indicating that its self-attention does not specialise under limited data.
 
 ---
 
